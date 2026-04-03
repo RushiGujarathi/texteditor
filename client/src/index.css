@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink: #1a1a2e;
+  --paper: #f8f6f1;
+  --accent: #c9470a;
+  --accent2: #2563eb;
+  --muted: #8a8585;
+  --border: #e2ddd6;
+  --surface: #ffffff;
+  --toolbar-bg: #1a1a2e;
+  --shadow: 0 4px 24px rgba(26,26,46,0.10);
+}
+
+body {
+  background: var(--paper);
+  font-family: 'DM Sans', sans-serif;
+  color: var(--ink);
+  min-height: 100vh;
+}
+
+.ql-editor {
+  font-family: 'DM Serif Display', serif !important;
+  font-size: 18px !important;
+  line-height: 1.85 !important;
+  color: var(--ink) !important;
+  min-height: 600px;
+  padding: 48px 56px !important;
+}
+
+.ql-editor p { margin-bottom: 0.5em; }
+.ql-container { border: none !important; }
+.ql-toolbar { display: none !important; } /* using custom toolbar */
+
+/* Remote cursors */
+.remote-cursor {
+  position: absolute;
+  pointer-events: none;
+  z-index: 100;
+}
+.remote-cursor-caret {
+  width: 2px;
+  height: 1.2em;
+  display: inline-block;
+  animation: blink 1s step-end infinite;
+}
+.remote-cursor-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: white;
+  padding: 1px 6px;
+  border-radius: 3px;
+  white-space: nowrap;
+  margin-top: -20px;
+  display: block;
+}
+@keyframes blink { 50% { opacity: 0; } }
