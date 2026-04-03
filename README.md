@@ -1,18 +1,20 @@
 # CollabDocs — Real-time Collaborative Text Editor
 
-Live URL: https://your-app.vercel.app
+Live URL: https://texteditor-flax.vercel.app/
 Demo Video: https://youtube.com/your-demo
 
-
 ## Setup
-```bash
 cd server && npm install && node index.js
 
-add .env file in backend 
+add .env file in server
 MONGO_URI=mongodb+srv://<username>:<password>@cluster0.1sxqxyg.mongodb.net/?appName=Cluster0
 PORT=3001
 
 cd client && npm install && npm run dev
+add .env file in client
+VITE_SERVER_URL=url of render
+
+
 
 ## Features
 - Real-time multi-user text editing (WebSocket + Socket.io)
