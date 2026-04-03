@@ -3,6 +3,17 @@
 Live URL: https://your-app.vercel.app
 Demo Video: https://youtube.com/your-demo
 
+
+## Setup
+```bash
+cd server && npm install && node index.js
+
+add .env file in backend 
+MONGO_URI=mongodb+srv://<username>:<password>@cluster0.1sxqxyg.mongodb.net/?appName=Cluster0
+PORT=3001
+
+cd client && npm install && npm run dev
+
 ## Features
 - Real-time multi-user text editing (WebSocket + Socket.io)
 - CRDT-based conflict resolution (Y.js)
@@ -26,12 +37,6 @@ MongoDB Atlas
 
 Conflict resolution: Y.js CRDT handles concurrent edits.
 Server echoes all operations to connected clients after applying to shared Y.Doc.
-
-## Setup
-```bash
-cd server && npm install && node index.js
-cd client && npm install && npm run dev
-```
 
 ## AI Tools Used
 - Claude (Anthropic) — architecture design, code generation, debugging
