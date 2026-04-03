@@ -1,7 +1,7 @@
 # CollabDocs — Real-time Collaborative Text Editor
 
-Live URL: https://texteditor-flax.vercel.app/
-Demo Video: https://youtube.com/your-demo
+Live URL:https://texteditor-flax.vercel.app/
+Demo Video:https://drive.google.com/file/d/1NoKIIOO0FoDK0QkYR5EZYSRLguheTcyM/view?usp=sharing
 
 ## Setup
 cd server && npm install && node index.js
